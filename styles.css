@@ -1,0 +1,66 @@
+*{
+    margin:20px;
+}
+
+.card {
+    box-sizing: content-box;
+    width: 500px;
+    height: 800px;
+    border:solid 3px black;
+    border-radius: 20px;
+    background-color: #AEC7B4;
+    padding:15px;
+}
+
+img{
+    width:500px;
+    height: 320px;
+    margin: auto;
+
+}
+
+p{
+    font-size: 23px;
+}
+
+.inv{ 
+    box-sizing: content-box;
+    width: 150px;
+    background-color:#149BF5;
+    color:#FBEB00;
+    margin:auto;
+    
+}
+
+.dr{
+    box-sizing: content-box;
+    width: 125px;
+    background-color:#F0DDB5;
+    color: black;
+    margin:auto;
+    
+}
+
+.subti{
+    box-sizing: border-box;
+    width: 280px;
+    height: 40px;
+background-color: greenyellow;
+color:blueviolet;
+    margin: auto;
+}
+.titulo {
+    margin: auto;
+    background-color: blanchedalmond;
+    width: 567px;
+    height: 40px;
+}
+
+.titulo:hover{
+    font-size: 37px;
+    width: 667px;
+    height: 50px;
+    margin: auto;
+    background-color:#149BF5;
+    color:#FBEB00
+}
